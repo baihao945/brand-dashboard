@@ -1,6 +1,6 @@
 {
   "fetch_date": "2026-12-08",
-  "fetch_time": "2026-12-08 01:17:30",
+  "fetch_time": "2026-12-08 16:14:03",
   "data_sources": [
     "Bing搜索结果数",
     "Yahoo Finance股价数据"
@@ -17,23 +17,23 @@
     "复旦微": {
       "sector": "安全芯片",
       "color": "#e74c3c",
-      "search_kw": "上海复旦微电子",
-      "bing_count": 155000,
+      "search_kw": "复旦微电子",
+      "bing_count": 87500,
       "stock_ticker": "688385.SS",
       "stock_data": {
         "price": 47.14,
-        "volume": 19131534,
-        "avg_volume": 19591078,
+        "volume": 18717274,
+        "avg_volume": 20436147,
         "currency": "CNY",
-        "change_pct": -0.42,
-        "trade_value": 901860501.0
+        "change_pct": -4.19,
+        "trade_value": 882332285.0
       }
     },
     "紫光同芯": {
       "sector": "安全芯片",
       "color": "#e74c3c",
-      "search_kw": "紫光同芯",
-      "bing_count": 97900,
+      "search_kw": "紫光同芯微电子",
+      "bing_count": 7510,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -41,7 +41,7 @@
       "sector": "安全芯片",
       "color": "#e74c3c",
       "search_kw": "晟元芯片",
-      "bing_count": 20600,
+      "bing_count": 20900,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -49,7 +49,7 @@
       "sector": "安全芯片",
       "color": "#e74c3c",
       "search_kw": "大唐微电子",
-      "bing_count": 22900,
+      "bing_count": 23300,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -57,15 +57,15 @@
       "sector": "安全芯片",
       "color": "#e74c3c",
       "search_kw": "天津国芯",
-      "bing_count": 34600,
+      "bing_count": 31100,
       "stock_ticker": null,
       "stock_data": null
     },
     "宏思": {
       "sector": "安全芯片",
       "color": "#e74c3c",
-      "search_kw": "北京宏思",
-      "bing_count": 56800,
+      "search_kw": "宏思电子",
+      "bing_count": 70900,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -73,7 +73,7 @@
       "sector": "安全芯片",
       "color": "#e74c3c",
       "search_kw": "上海航芯",
-      "bing_count": 155000,
+      "bing_count": 159000,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -81,7 +81,7 @@
       "sector": "安全芯片",
       "color": "#e74c3c",
       "search_kw": "方正微电子",
-      "bing_count": 116000,
+      "bing_count": 14800,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -89,90 +89,90 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "意法半导体",
-      "bing_count": 7760,
+      "bing_count": 159000,
       "stock_ticker": "STM",
       "stock_data": {
-        "price": 42.53,
-        "volume": 10646560,
-        "avg_volume": 9038412,
+        "price": 40.45,
+        "volume": 2111883,
+        "avg_volume": 7987696,
         "currency": "USD",
-        "change_pct": -2.18,
-        "trade_value": 452798184.0
+        "change_pct": -4.53,
+        "trade_value": 85425669.0
       }
     },
     "瑞萨": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "瑞萨电子",
-      "bing_count": 0,
+      "bing_count": 123000,
       "stock_ticker": "6723.T",
       "stock_data": {
-        "price": 2712.5,
-        "volume": 2991300,
-        "avg_volume": 9296200,
+        "price": 2762.5,
+        "volume": 11509500,
+        "avg_volume": 10999840,
         "currency": "JPY",
-        "change_pct": -4.07,
-        "trade_value": 8113901250.0
+        "change_pct": -2.3,
+        "trade_value": 31794993750.0
       }
     },
     "NXP": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "恩智浦半导体",
-      "bing_count": 66200,
+      "bing_count": 92400,
       "stock_ticker": "NXPI",
       "stock_data": {
-        "price": 268.6,
-        "volume": 4360597,
-        "avg_volume": 5310839,
+        "price": 255.72,
+        "volume": 559566,
+        "avg_volume": 4301333,
         "currency": "USD",
-        "change_pct": -0.62,
-        "trade_value": 1171256381.0
+        "change_pct": -2.96,
+        "trade_value": 143092218.0
       }
     },
     "英飞凌": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "英飞凌",
-      "bing_count": 92300,
+      "bing_count": 87500,
       "stock_ticker": "IFX.DE",
       "stock_data": {
-        "price": 47.03,
-        "volume": 3006223,
-        "avg_volume": 4153233,
+        "price": 45.71,
+        "volume": 1617760,
+        "avg_volume": 3326540,
         "currency": "EUR",
-        "change_pct": 3.65,
-        "trade_value": 141382664.0
+        "change_pct": -0.05,
+        "trade_value": 73939724.0
       }
     },
     "新唐": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "新唐科技",
-      "bing_count": 363000,
+      "bing_count": 372000,
       "stock_ticker": "4919.TW",
       "stock_data": {
-        "price": 102.5,
-        "volume": 1471650,
-        "avg_volume": 6570149,
+        "price": 107.5,
+        "volume": 11278077,
+        "avg_volume": 8531434,
         "currency": "TWD",
-        "change_pct": 8.35,
-        "trade_value": 150844125.0
+        "change_pct": 13.64,
+        "trade_value": 1212393278.0
       }
     },
     "兆易创新": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "兆易创新",
-      "bing_count": 23600,
+      "bing_count": 185000,
       "stock_ticker": "603986.SS",
       "stock_data": {
         "price": 218.5,
-        "volume": 38452590,
-        "avg_volume": 44577628,
+        "volume": 29003821,
+        "avg_volume": 39021893,
         "currency": "CNY",
-        "change_pct": -9.95,
-        "trade_value": 8401890915.0
+        "change_pct": -11.16,
+        "trade_value": 6337334888.0
       }
     },
     "华大半导体": {
@@ -187,22 +187,22 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "汇顶科技",
-      "bing_count": 7770,
+      "bing_count": 257000,
       "stock_ticker": "603160.SS",
       "stock_data": {
         "price": 52.03,
-        "volume": 7068273,
-        "avg_volume": 6830435,
+        "volume": 8460272,
+        "avg_volume": 7476549,
         "currency": "CNY",
-        "change_pct": -3.47,
-        "trade_value": 367762236.0
+        "change_pct": -2.75,
+        "trade_value": 440187942.0
       }
     },
     "航顺": {
       "sector": "MCU",
       "color": "#3498db",
-      "search_kw": "HK32航顺",
-      "bing_count": 7520,
+      "search_kw": "航顺芯片",
+      "bing_count": 44100,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -210,45 +210,45 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "灵动微电子",
-      "bing_count": 0,
+      "bing_count": 7770,
       "stock_ticker": null,
       "stock_data": null
     },
     "ADI": {
       "sector": "MCU",
       "color": "#3498db",
-      "search_kw": "Analog Devices",
-      "bing_count": 77900,
+      "search_kw": "亚德诺半导体",
+      "bing_count": 21000,
       "stock_ticker": "ADI",
       "stock_data": {
-        "price": 350.09,
-        "volume": 3844516,
-        "avg_volume": 4740203,
+        "price": 338.98,
+        "volume": 583198,
+        "avg_volume": 3768239,
         "currency": "USD",
-        "change_pct": -5.17,
-        "trade_value": 1345926592.0
+        "change_pct": -3.64,
+        "trade_value": 197692464.0
       }
     },
     "TI": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "德州仪器",
-      "bing_count": 496000,
+      "bing_count": 64900,
       "stock_ticker": "TXN",
       "stock_data": {
-        "price": 282.19,
-        "volume": 6489387,
-        "avg_volume": 6620677,
+        "price": 275.51,
+        "volume": 969765,
+        "avg_volume": 5299013,
         "currency": "USD",
-        "change_pct": -4.34,
-        "trade_value": 1831240133.0
+        "change_pct": -3.28,
+        "trade_value": 267175111.0
       }
     },
     "CYPRESS": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "赛普拉斯半导体",
-      "bing_count": 114000,
+      "bing_count": 827000,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -256,22 +256,22 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "微芯科技",
-      "bing_count": 9290,
+      "bing_count": 265000,
       "stock_ticker": "MCHP",
       "stock_data": {
-        "price": 62.5,
-        "volume": 13420893,
-        "avg_volume": 14270818,
+        "price": 59.54,
+        "volume": 2051288,
+        "avg_volume": 11823697,
         "currency": "USD",
-        "change_pct": -2.98,
-        "trade_value": 838805812.0
+        "change_pct": -3.7,
+        "trade_value": 122133689.0
       }
     },
     "芯旺": {
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "芯旺微电子",
-      "bing_count": 0,
+      "bing_count": 25600,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -279,7 +279,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "MEGAWIN",
-      "bing_count": 21800,
+      "bing_count": 86500,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -287,7 +287,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "纳瓦塔NAVOTA",
-      "bing_count": 38500,
+      "bing_count": 39500,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -295,7 +295,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "芯圣电子",
-      "bing_count": 50300,
+      "bing_count": 25600,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -303,15 +303,15 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "赛元微电子",
-      "bing_count": 114000,
+      "bing_count": 68700,
       "stock_ticker": null,
       "stock_data": null
     },
     "苏州国芯": {
       "sector": "MCU",
       "color": "#3498db",
-      "search_kw": "国芯科技MCU",
-      "bing_count": 99800,
+      "search_kw": "苏州国芯",
+      "bing_count": 26600,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -326,8 +326,8 @@
     "小华半导体": {
       "sector": "MCU",
       "color": "#3498db",
-      "search_kw": "小华半导体MCU",
-      "bing_count": 56100,
+      "search_kw": "小华半导体",
+      "bing_count": 4720,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -335,7 +335,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "先楫半导体",
-      "bing_count": 162000,
+      "bing_count": 12800,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -343,7 +343,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "雅特力半导体",
-      "bing_count": 21500,
+      "bing_count": 41400,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -351,7 +351,7 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "极海半导体",
-      "bing_count": 2290,
+      "bing_count": 176000,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -359,37 +359,37 @@
       "sector": "MCU",
       "color": "#3498db",
       "search_kw": "中颖电子",
-      "bing_count": 623000,
+      "bing_count": 194000,
       "stock_ticker": "300327.SZ",
       "stock_data": {
         "price": 19.72,
-        "volume": 6671346,
-        "avg_volume": 7726135,
+        "volume": 7217416,
+        "avg_volume": 7426912,
         "currency": "CNY",
-        "change_pct": -5.1,
-        "trade_value": 131558939.0
+        "change_pct": -5.96,
+        "trade_value": 142327439.0
       }
     },
     "NORDIC": {
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "Nordic半导体",
-      "bing_count": 132000,
+      "bing_count": 133000,
       "stock_ticker": "NOD.OL",
       "stock_data": {
-        "price": 180.9,
-        "volume": 711646,
-        "avg_volume": 931189,
+        "price": 181.5,
+        "volume": 543561,
+        "avg_volume": 838071,
         "currency": "NOK",
-        "change_pct": 3.37,
-        "trade_value": 128736757.0
+        "change_pct": 3.48,
+        "trade_value": 98656322.0
       }
     },
     "Dialog": {
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "Dialog半导体",
-      "bing_count": 150000,
+      "bing_count": 142000,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -397,22 +397,22 @@
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "泰凌微电子",
-      "bing_count": 43500,
+      "bing_count": 8070,
       "stock_ticker": "688591.SS",
       "stock_data": {
         "price": 26.29,
-        "volume": 5241919,
-        "avg_volume": 5742939,
+        "volume": 6678029,
+        "avg_volume": 5886523,
         "currency": "CNY",
-        "change_pct": -7.72,
-        "trade_value": 137810055.0
+        "change_pct": -7.92,
+        "trade_value": 175565389.0
       }
     },
     "上海博通": {
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "上海博通",
-      "bing_count": 155000,
+      "bing_count": 159000,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -420,22 +420,22 @@
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "卓胜微",
-      "bing_count": 40700,
+      "bing_count": 91100,
       "stock_ticker": "300782.SZ",
       "stock_data": {
         "price": 48.22,
-        "volume": 8356967,
-        "avg_volume": 9343259,
+        "volume": 11778413,
+        "avg_volume": 9680125,
         "currency": "CNY",
-        "change_pct": -8.6,
-        "trade_value": 402972959.0
+        "change_pct": -10.02,
+        "trade_value": 567955089.0
       }
     },
     "易兆微": {
       "sector": "蓝牙",
       "color": "#2ecc71",
       "search_kw": "易兆微",
-      "bing_count": 7780,
+      "bing_count": 7200,
       "stock_ticker": null,
       "stock_data": null
     },
@@ -443,30 +443,30 @@
       "sector": "BMS",
       "color": "#f39c12",
       "search_kw": "芯海科技",
-      "bing_count": 36300,
+      "bing_count": 25600,
       "stock_ticker": "688595.SS",
       "stock_data": {
         "price": 21.78,
-        "volume": 2827431,
-        "avg_volume": 2915308,
+        "volume": 3399549,
+        "avg_volume": 3117199,
         "currency": "CNY",
-        "change_pct": -3.67,
-        "trade_value": 61581449.0
+        "change_pct": -6.52,
+        "trade_value": 74042180.0
       }
     },
     "国民技术": {
       "sector": "自身",
       "color": "#1a56c4",
       "search_kw": "国民技术",
-      "bing_count": 95800,
+      "bing_count": 23400,
       "stock_ticker": "300077.SZ",
       "stock_data": {
         "price": 18.92,
-        "volume": 103367730,
-        "avg_volume": 76776377,
+        "volume": 95532625,
+        "avg_volume": 88264400,
         "currency": "CNY",
-        "change_pct": 23.02,
-        "trade_value": 1955717459.0
+        "change_pct": 19.29,
+        "trade_value": 1807477272.0
       }
     }
   },
@@ -474,69 +474,69 @@
     "机器人芯片": {
       "color": "#9b59b6",
       "search_kw": "机器人芯片",
-      "bing_count": 55500
+      "bing_count": 56000
     },
     "AI芯片": {
       "color": "#1abc9c",
       "search_kw": "AI芯片",
-      "bing_count": 13000
+      "bing_count": 8330
     }
   },
   "mcu_applications": {
     "国民技术": {
       "areas": {
-        "机器人": 0,
-        "AI": 135000,
-        "汽车电子": 107000,
-        "工业控制": 92,
-        "消费电子": 44800
+        "机器人": 114000,
+        "AI": 114000,
+        "汽车电子": 114000,
+        "工业控制": 114000,
+        "消费电子": 114000
       },
-      "top_area": "AI",
-      "top_count": 135000
+      "top_area": "机器人",
+      "top_count": 114000
     },
     "兆易创新": {
       "areas": {
-        "机器人": 23600,
-        "AI": 23600,
-        "汽车电子": 23600,
-        "工业控制": 23600,
-        "消费电子": 23600
-      },
-      "top_area": "机器人",
-      "top_count": 23600
-    },
-    "中颖": {
-      "areas": {
-        "机器人": 623000,
-        "AI": 623000,
-        "汽车电子": 623000,
-        "工业控制": 623000,
-        "消费电子": 623000
-      },
-      "top_area": "机器人",
-      "top_count": 623000
-    },
-    "TI": {
-      "areas": {
-        "机器人": 23500,
-        "AI": 50,
-        "汽车电子": 66000,
-        "工业控制": 0,
+        "机器人": 5710,
+        "AI": 18100,
+        "汽车电子": 10300,
+        "工业控制": 9970,
         "消费电子": 50
       },
-      "top_area": "汽车电子",
-      "top_count": 66000
+      "top_area": "AI",
+      "top_count": 18100
+    },
+    "CYPRESS": {
+      "areas": {
+        "机器人": 88300,
+        "AI": 7580,
+        "汽车电子": 30300,
+        "工业控制": 71000,
+        "消费电子": 66100
+      },
+      "top_area": "机器人",
+      "top_count": 88300
     },
     "新唐": {
       "areas": {
-        "机器人": 363000,
-        "AI": 363000,
-        "汽车电子": 363000,
-        "工业控制": 363000,
-        "消费电子": 363000
+        "机器人": 372000,
+        "AI": 372000,
+        "汽车电子": 372000,
+        "工业控制": 372000,
+        "消费电子": 372000
       },
       "top_area": "机器人",
-      "top_count": 363000
+      "top_count": 372000
+    },
+    "Microchip": {
+      "areas": {
+        "机器人": 265000,
+        "AI": 265000,
+        "汽车电子": 265000,
+        "工业控制": 265000,
+        "消费电子": 265000
+      },
+      "top_area": "机器人",
+      "top_count": 265000
     }
   }
 }
